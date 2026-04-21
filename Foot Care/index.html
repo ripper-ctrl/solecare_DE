@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoleCare — Premium Foot Care Services</title>
+  <meta name="description" content="Professional foot care services including pedicures, medical treatments, and reflexology. Book your appointment today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <i class="fas fa-spa"></i>
+        Sole<span>Care</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#booking" class="nav-link">Book Now</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#booking" class="btn btn-primary btn-sm">Book Appointment</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-tag animate-on-scroll">✦ Premium Foot Care</p>
+      <h1 class="animate-on-scroll">Treat Your Feet<br />to <em>Perfection</em></h1>
+      <p class="hero-desc animate-on-scroll">
+        Expert podiatric care, luxurious pedicures, and therapeutic treatments. 
+        Your comfort begins from the ground up.
+      </p>
+      <div class="hero-btns animate-on-scroll">
+        <a href="#booking" class="btn btn-primary btn-lg">Book Appointment</a>
+        <a href="#services" class="btn btn-outline btn-lg">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== STATS ==================== -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-item animate-on-scroll">
+        <span class="stat-number" data-count="2500">0</span>+
+        <span class="stat-label">Happy Clients</span>
+      </div>
+      <div class="stat-item animate-on-scroll">
+        <span class="stat-number" data-count="15">0</span>+
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="stat-item animate-on-scroll">
+        <span class="stat-number" data-count="30">0</span>+
+        <span class="stat-label">Treatments</span>
+      </div>
+      <div class="stat-item animate-on-scroll">
+        <span class="stat-number" data-count="98">0</span>%
+        <span class="stat-label">Satisfaction Rate</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES ==================== -->
+  <section class="services" id="services">
+    <div class="container">
+      <p class="section-tag animate-on-scroll">What We Offer</p>
+      <h2 class="section-title animate-on-scroll">Our <em>Services</em></h2>
+      <p class="section-desc animate-on-scroll">Comprehensive foot care solutions tailored to your needs</p>
+      <div class="services-grid" id="servicesGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-images animate-on-scroll">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?w=600&h=700&fit=crop" alt="Foot care specialist at work" loading="lazy" />
+        </div>
+        <div class="about-img-accent">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=400&h=300&fit=crop" alt="Relaxing foot spa" loading="lazy" />
+        </div>
+      </div>
+      <div class="about-text animate-on-scroll">
+        <p class="section-tag">About Us</p>
+        <h2 class="section-title left">Why Choose <em>SoleCare</em>?</h2>
+        <p>With over 15 years of dedicated foot care expertise, SoleCare combines medical-grade treatments with spa-like luxury. Our certified podiatrists and skilled therapists ensure every visit leaves you walking on clouds.</p>
+        <ul class="about-features">
+          <li><i class="fas fa-check-circle"></i> Board-certified podiatrists</li>
+          <li><i class="fas fa-check-circle"></i> Medical-grade sterilization</li>
+          <li><i class="fas fa-check-circle"></i> Premium organic products</li>
+          <li><i class="fas fa-check-circle"></i> Personalized treatment plans</li>
+          <li><i class="fas fa-check-circle"></i> Relaxing spa environment</li>
+        </ul>
+        <a href="#booking" class="btn btn-primary">Schedule a Visit</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <p class="section-tag animate-on-scroll">Client Stories</p>
+      <h2 class="section-title animate-on-scroll">What Our Clients <em>Say</em></h2>
+      <div class="testimonials-grid" id="testimonialsGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BOOKING ==================== -->
+  <section class="booking" id="booking">
+    <div class="container">
+      <p class="section-tag animate-on-scroll">Schedule Visit</p>
+      <h2 class="section-title animate-on-scroll">Book Your <em>Appointment</em></h2>
+      <p class="section-desc animate-on-scroll">Select a service, pick your time, and we'll take care of the rest</p>
+
+      <div class="booking-wrapper animate-on-scroll">
+        <!-- Step indicators -->
+        <div class="booking-steps">
+          <div class="step active" data-step="1"><span>1</span> Service</div>
+          <div class="step" data-step="2"><span>2</span> Details</div>
+          <div class="step" data-step="3"><span>3</span> Payment</div>
+          <div class="step" data-step="4"><span>4</span> Confirmed</div>
+        </div>
+
+        <!-- Step 1: Choose Service -->
+        <form id="bookingForm">
+          <div class="booking-step-content active" id="step1">
+            <h3>Choose a Service</h3>
+            <div class="service-select-grid" id="serviceSelectGrid">
+              <!-- Injected by JS -->
+            </div>
+          </div>
+
+          <!-- Step 2: Personal Details -->
+          <div class="booking-step-content" id="step2">
+            <h3>Your Details</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" placeholder="Jane Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" placeholder="jane@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" placeholder="(123) 456-7890" required />
+              </div>
+              <div class="form-group">
+                <label for="date">Preferred Date *</label>
+                <input type="date" id="date" required />
+              </div>
+              <div class="form-group">
+                <label for="time">Preferred Time *</label>
+                <select id="time" required>
+                  <option value="">Select time...</option>
+                  <option>9:00 AM</option>
+                  <option>10:00 AM</option>
+                  <option>11:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>1:00 PM</option>
+                  <option>2:00 PM</option>
+                  <option>3:00 PM</option>
+                  <option>4:00 PM</option>
+                  <option>5:00 PM</option>
+                </select>
+              </div>
+              <div class="form-group full-width">
+                <label for="notes">Special Notes</label>
+                <textarea id="notes" rows="3" placeholder="Any allergies, conditions, or preferences..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3: Payment -->
+          <div class="booking-step-content" id="step3">
+            <h3>Payment</h3>
+            <div class="payment-summary" id="paymentSummary">
+              <!-- Injected by JS -->
+            </div>
+            <div class="payment-methods">
+              <label class="payment-method">
+                <input type="radio" name="paymentMethod" value="card" checked />
+                <div class="payment-method-card">
+                  <i class="fas fa-credit-card"></i>
+                  <span>Credit / Debit Card</span>
+                </div>
+              </label>
+              <label class="payment-method">
+                <input type="radio" name="paymentMethod" value="paypal" />
+                <div class="payment-method-card">
+                  <i class="fab fa-paypal"></i>
+                  <span>PayPal</span>
+                </div>
+              </label>
+              <label class="payment-method">
+                <input type="radio" name="paymentMethod" value="inperson" />
+                <div class="payment-method-card">
+                  <i class="fas fa-store"></i>
+                  <span>Pay In Person</span>
+                </div>
+              </label>
+            </div>
+            <div class="card-form" id="cardForm">
+              <div class="form-grid">
+                <div class="form-group full-width">
+                  <label for="cardNumber">Card Number</label>
+                  <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" />
+                </div>
+                <div class="form-group">
+                  <label for="expiry">Expiry</label>
+                  <input type="text" id="expiry" placeholder="MM/YY" maxlength="5" />
+                </div>
+                <div class="form-group">
+                  <label for="cvv">CVV</label>
+                  <input type="text" id="cvv" placeholder="123" maxlength="4" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4: Confirmation -->
+          <div class="booking-step-content" id="step4">
+            <div class="confirmation">
+              <div class="confirm-icon"><i class="fas fa-check-circle"></i></div>
+              <h3>Appointment Confirmed!</h3>
+              <p>Thank you for booking with SoleCare. A confirmation email has been sent.</p>
+              <div class="confirm-details" id="confirmDetails">
+                <!-- Injected by JS -->
+              </div>
+              <a href="#" class="btn btn-primary" onclick="resetBooking(); return false;">Book Another</a>
+            </div>
+          </div>
+
+          <!-- Navigation buttons -->
+          <div class="booking-nav" id="bookingNav">
+            <button type="button" class="btn btn-outline" id="prevBtn" style="display:none;">Back</button>
+            <button type="button" class="btn btn-primary" id="nextBtn">Continue</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info animate-on-scroll">
+        <p class="section-tag">Get in Touch</p>
+        <h2 class="section-title left">Contact <em>Us</em></h2>
+        <p>Have questions? Reach out and we'll get back to you within 24 hours.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Visit Us</strong>
+              <p>123 Wellness Ave, Suite 200<br />Beverly Hills, CA 90210</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <strong>Call Us</strong>
+              <p>(310) 555-0198</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong>Email Us</strong>
+              <p>hello@solecare.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong>Hours</strong>
+              <p>Mon-Sat: 9AM – 7PM<br />Sun: 10AM – 4PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form animate-on-scroll" id="contactForm">
+        <div class="form-group">
+          <label for="contactName">Your Name</label>
+          <input type="text" id="contactName" placeholder="Jane Doe" required />
+        </div>
+        <div class="form-group">
+          <label for="contactEmail">Email</label>
+          <input type="email" id="contactEmail" placeholder="jane@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="contactSubject">Subject</label>
+          <input type="text" id="contactSubject" placeholder="Inquiry about..." />
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" rows="5" placeholder="Your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <i class="fas fa-spa"></i> Sole<span>Care</span>
+          </a>
+          <p>Premium foot care services for your comfort and well-being. Walk with confidence.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#about">About Us</a>
+          <a href="#booking">Book Now</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <a href="#services">Medical Pedicure</a>
+          <a href="#services">Reflexology</a>
+          <a href="#services">Nail Care</a>
+          <a href="#services">Diabetic Foot Care</a>
+          <a href="#services">Custom Orthotics</a>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Get tips & exclusive offers.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email" required />
+            <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SoleCare. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CHAT WIDGET ==================== -->
+  <div class="chat-widget" id="chatWidget">
+    <button class="chat-toggle" id="chatToggle" aria-label="Open chat">
+      <i class="fas fa-comments"></i>
+      <span class="chat-badge" id="chatBadge" style="display:none;">1</span>
+    </button>
+    <div class="chat-window" id="chatWindow">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar online">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=80&h=80&fit=crop&crop=face" alt="Support" />
+          </div>
+          <div>
+            <strong>Dr. Sarah</strong>
+            <span class="chat-status">Online</span>
+          </div>
+        </div>
+        <button class="chat-close" id="chatClose" aria-label="Close chat"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <!-- Messages injected by JS -->
+      </div>
+      <form class="chat-input-area" id="chatForm">
+        <input type="text" id="chatInput" placeholder="Type a message..." autocomplete="off" />
+        <button type="submit" aria-label="Send"><i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
